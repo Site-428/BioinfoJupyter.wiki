@@ -10,7 +10,7 @@ Demo网址：http://www.bmeonline.cn/jupyter
 ## 普通用户
 部署完毕后可用服务器IP地址访问。部署完成后，默认建立root账户。密码为**首次登录认证**。
 
-![image](http://share.bmeonline.cn/root/bioinfo-jupyter/wikis/uploads/3f1bfed007c44118559b0832849ea93d/image.png)
+![image](http://share.bmeonline.cn/root/bioinfo-jupyter/raw/mytljh/login.png)
 
 登录成功后将进入JupyterLab界面，可便捷地上传数据或编写、运行脚本。JupyterLab的基本使用教程请参考相关[文档](https://jupyterlab.readthedocs.io/)。
 
